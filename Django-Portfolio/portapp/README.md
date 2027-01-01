@@ -1,1 +1,1 @@
-
+Django portfolio application files
